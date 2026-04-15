@@ -1,0 +1,4 @@
+.env
+menv/
+__pychache__/
+*.pyc
